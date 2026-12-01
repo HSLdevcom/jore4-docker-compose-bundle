@@ -60,7 +60,7 @@ services:
   jore4-hastus-base:
     container_name: "hastus"
     # you may replace the bundled docker image by setting $HASTUS_DOCKER_IMAGE
-    image: "${HASTUS_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hastus:main-2026-11-18-a56f2e506005961d351957f0fa7435843f0b43dd}"
+    image: "${HASTUS_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hastus:main-2026-12-01-7c3ad28f2c212769a3c588bf096503c437b32fd9}"
     restart: "unless-stopped"
     networks:
       - jore4
