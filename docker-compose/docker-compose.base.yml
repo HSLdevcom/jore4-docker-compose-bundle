@@ -285,7 +285,7 @@ services:
   jore4-timetablesapi-base:
     container_name: "timetablesapi"
     # you may replace the bundled docker image by setting $TIMETABLESAPI_DOCKER_IMAGE
-    image: "${TIMETABLESAPI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-timetables-api:main-2026-11-23-6636ff291fe6428ee70d7626b2c62371bc9602c6}"
+    image: "${TIMETABLESAPI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-timetables-api:main-2026-12-02-4b2e324fefd8b7f56602b21c689daaa17cebe367}"
     restart: "unless-stopped"
     networks:
       - jore4
