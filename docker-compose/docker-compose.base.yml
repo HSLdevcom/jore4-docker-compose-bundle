@@ -73,7 +73,7 @@ services:
   jore4-hasura-base:
     container_name: "hasura"
     # you may replace the bundled docker image by setting $HASURA_DOCKER_IMAGE
-    image: "${HASURA_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hsl-hasura:main-2026-12-09-b599ec63ceed8555530e0133dbb0f21850caf07b}"
+    image: "${HASURA_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hsl-hasura:main-2026-12-11-0997d5feaf33d6b768f660f898803d19bbe0876c}"
     restart: "unless-stopped"
     networks:
       - jore4
