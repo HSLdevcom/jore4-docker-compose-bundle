@@ -141,6 +141,8 @@ secrets:
     file: ./secret-auth-db-hasura-username
   auth-db-hostname:
     file: ./secret-auth-db-hostname
+  auth-db-main-name:
+    file: ./secret-auth-db-main-name
   auth-db-name:
     file: ./secret-auth-db-name
   auth-db-password:
@@ -189,6 +191,8 @@ secrets:
     file: ./secret-jore3importer-jore4-db-database
   jore3importer-jore4-db-hostname:
     file: ./secret-jore3importer-jore4-db-hostname
+  jore3importer-jore4-db-main-name:
+    file: ./secret-jore3importer-jore4-db-main-name
   jore3importer-jore4-db-password:
     file: ./secret-jore3importer-jore4-db-password
   jore3importer-jore4-db-username:
@@ -251,6 +255,8 @@ secrets:
     file: ./secret-tiamat-tiamat-db-database
   tiamat-tiamat-db-hostname:
     file: ./secret-tiamat-tiamat-db-hostname
+  tiamat-tiamat-db-main-database:
+    file: ./secret-tiamat-tiamat-db-main-database
   tiamat-tiamat-db-password:
     file: ./secret-tiamat-tiamat-db-password
   tiamat-tiamat-db-username:
@@ -263,3 +269,5 @@ secrets:
     file: ./secret-timetablesapi-jore4-db-password
   timetablesapi-jore4-db-username:
     file: ./secret-timetablesapi-jore4-db-username
+  timetablesapi-jore4-main-db-database:
+    file: ./secret-timetablesapi-jore4-main-db-database

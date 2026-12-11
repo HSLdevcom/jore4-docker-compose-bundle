@@ -25,6 +25,8 @@ services:
         target: /mnt/secrets-store/db-hasura-username
       - source: auth-db-hostname
         target: /mnt/secrets-store/db-hostname
+      - source: auth-db-main-name
+        target: /mnt/secrets-store/db-main-name
       - source: auth-db-name
         target: /mnt/secrets-store/db-name
       - source: auth-db-password
@@ -134,6 +136,8 @@ services:
         target: /mnt/secrets-store/jore4-db-database
       - source: jore3importer-jore4-db-hostname
         target: /mnt/secrets-store/jore4-db-hostname
+      - source: jore3importer-jore4-db-main-name
+        target: /mnt/secrets-store/jore4-db-main-name
       - source: jore3importer-jore4-db-password
         target: /mnt/secrets-store/jore4-db-password
       - source: jore3importer-jore4-db-username
@@ -277,6 +281,8 @@ services:
         target: /mnt/secrets-store/tiamat-db-database
       - source: tiamat-tiamat-db-hostname
         target: /mnt/secrets-store/tiamat-db-hostname
+      - source: tiamat-tiamat-db-main-database
+        target: /mnt/secrets-store/tiamat-db-main-database
       - source: tiamat-tiamat-db-password
         target: /mnt/secrets-store/tiamat-db-password
       - source: tiamat-tiamat-db-username
@@ -300,6 +306,8 @@ services:
         target: /mnt/secrets-store/jore4-db-password
       - source: timetablesapi-jore4-db-username
         target: /mnt/secrets-store/jore4-db-username
+      - source: timetablesapi-jore4-main-db-database
+        target: /mnt/secrets-store/jore4-main-db-database
 
   jore4-ui-base:
     container_name: "ui"
