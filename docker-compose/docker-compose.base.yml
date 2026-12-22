@@ -43,7 +43,7 @@ services:
   jore4-cypress-base:
     container_name: "cypress"
     # you may replace the bundled docker image by setting $CYPRESS_DOCKER_IMAGE
-    image: "${CYPRESS_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-cypress:main-2026-12-16-d4049c8c9c51aea7edf7f55fbba5cc8134468f25}"
+    image: "${CYPRESS_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-cypress:main-2026-12-22-6afffc6c8b59126f78296870505ffac3d398d0d1}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -73,7 +73,7 @@ services:
   jore4-hasura-base:
     container_name: "hasura"
     # you may replace the bundled docker image by setting $HASURA_DOCKER_IMAGE
-    image: "${HASURA_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hsl-hasura:main-2026-12-11-0997d5feaf33d6b768f660f898803d19bbe0876c}"
+    image: "${HASURA_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hsl-hasura:main-2026-12-21-57201cd6626a0735dfa8977232b955c2106a5aac}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -176,7 +176,7 @@ services:
   jore4-mapmatchingdb-base:
     container_name: "mapmatchingdb"
     # you may replace the bundled docker image by setting $MAPMATCHINGDB_DOCKER_IMAGE
-    image: "${MAPMATCHINGDB_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-postgres-mapmatching:main-2026-11-16-c04a8b2491ebe39cb19a7d3161c0531f96900af9}"
+    image: "${MAPMATCHINGDB_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-postgres-mapmatching:main-2026-12-18-e1f050301b5ae3cb1c32a0a8aaebaf7c4d53a559}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -220,7 +220,7 @@ services:
   jore4-testdb-base:
     container_name: "testdb"
     # you may replace the bundled docker image by setting $TESTDB_DOCKER_IMAGE
-    image: "${TESTDB_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-postgres-azuredbmock:main-2026-11-16-c04a8b2491ebe39cb19a7d3161c0531f96900af9}"
+    image: "${TESTDB_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-postgres-azuredbmock:main-2026-12-18-e1f050301b5ae3cb1c32a0a8aaebaf7c4d53a559}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -270,7 +270,7 @@ services:
   jore4-tiamat-base:
     container_name: "tiamat"
     # you may replace the bundled docker image by setting $TIAMAT_DOCKER_IMAGE
-    image: "${TIAMAT_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-tiamat:main-2026-11-18-3002b2ee76b977a42fa5b4490cd1a45cd00c717b}"
+    image: "${TIAMAT_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-tiamat:main-2026-12-18-6b503a4b296b99c9b0282ec2d80feac6377216d7}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -291,7 +291,7 @@ services:
   jore4-timetablesapi-base:
     container_name: "timetablesapi"
     # you may replace the bundled docker image by setting $TIMETABLESAPI_DOCKER_IMAGE
-    image: "${TIMETABLESAPI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-timetables-api:main-2026-12-02-4b2e324fefd8b7f56602b21c689daaa17cebe367}"
+    image: "${TIMETABLESAPI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-timetables-api:main-2026-12-22-1f6e01817e97994b1e07a27041700aed78c9ae97}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -312,7 +312,7 @@ services:
   jore4-ui-base:
     container_name: "ui"
     # you may replace the bundled docker image by setting $UI_DOCKER_IMAGE
-    image: "${UI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-ui:main-2026-12-16-d4049c8c9c51aea7edf7f55fbba5cc8134468f25}"
+    image: "${UI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-ui:main-2026-12-22-6afffc6c8b59126f78296870505ffac3d398d0d1}"
     restart: "unless-stopped"
     networks:
       - jore4
