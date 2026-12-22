@@ -73,7 +73,7 @@ services:
   jore4-hasura-base:
     container_name: "hasura"
     # you may replace the bundled docker image by setting $HASURA_DOCKER_IMAGE
-    image: "${HASURA_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hsl-hasura:main-2026-12-21-57201cd6626a0735dfa8977232b955c2106a5aac}"
+    image: "${HASURA_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-hsl-hasura:main-2026-12-22-fd8b328eb36c81be53e1469771506839b6adc443}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -270,7 +270,7 @@ services:
   jore4-tiamat-base:
     container_name: "tiamat"
     # you may replace the bundled docker image by setting $TIAMAT_DOCKER_IMAGE
-    image: "${TIAMAT_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-tiamat:main-2026-12-18-6b503a4b296b99c9b0282ec2d80feac6377216d7}"
+    image: "${TIAMAT_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-tiamat:main-2026-12-22-9058e164d7bb8f09d0c077afc0b3dc09a08d9ae7}"
     restart: "unless-stopped"
     networks:
       - jore4
@@ -291,7 +291,7 @@ services:
   jore4-timetablesapi-base:
     container_name: "timetablesapi"
     # you may replace the bundled docker image by setting $TIMETABLESAPI_DOCKER_IMAGE
-    image: "${TIMETABLESAPI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-timetables-api:main-2026-12-22-1f6e01817e97994b1e07a27041700aed78c9ae97}"
+    image: "${TIMETABLESAPI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-timetables-api:main-2026-12-22-242233c9910f0e4e0f21decafe41d89ba8356ee2}"
     restart: "unless-stopped"
     networks:
       - jore4
