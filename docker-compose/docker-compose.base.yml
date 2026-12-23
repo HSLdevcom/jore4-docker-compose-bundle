@@ -312,7 +312,7 @@ services:
   jore4-ui-base:
     container_name: "ui"
     # you may replace the bundled docker image by setting $UI_DOCKER_IMAGE
-    image: "${UI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-ui:main-2026-12-22-6afffc6c8b59126f78296870505ffac3d398d0d1}"
+    image: "${UI_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-ui:main-2026-12-23-609b8119db6d816a3dfe8f5cd1cc263dbc8b6f38}"
     restart: "unless-stopped"
     networks:
       - jore4
