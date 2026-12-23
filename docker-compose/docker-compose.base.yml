@@ -43,7 +43,7 @@ services:
   jore4-cypress-base:
     container_name: "cypress"
     # you may replace the bundled docker image by setting $CYPRESS_DOCKER_IMAGE
-    image: "${CYPRESS_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-cypress:main-2026-12-22-6afffc6c8b59126f78296870505ffac3d398d0d1}"
+    image: "${CYPRESS_DOCKER_IMAGE:-crjore4prod001.azurecr.io/jore4-cypress:main-2026-12-23-609b8119db6d816a3dfe8f5cd1cc263dbc8b6f38}"
     restart: "unless-stopped"
     networks:
       - jore4
